@@ -41,4 +41,4 @@ Thumbs.db
 node_modules/
 __pycache__/
 .env.production
-
+.env.example
